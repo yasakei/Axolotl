@@ -1,0 +1,47 @@
+# Build artifacts
+*.o
+*.dylib
+*.so
+.build/
+build/
+dist/
+
+# Compiled binaries
+AxolotlPrefs
+Axolotl
+
+# macOS/iOS specific
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Build output directories
+Debian/
+Packages/
+packages/
+.theos/
+
+# JBP build output
+JBP/
+JBP/.theos/
+
+# Build scripts and utilities (if generated)
+SetFileChangeDate
+
+# Logs
+*.log
+*.log.*
+
+# Temporary files
+*.tmp
+*.bak
+*.deb
+
+# Dependencies (if any)
+node_modules/
+
+# Editor backups
+*.orig
