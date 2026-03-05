@@ -1,1 +1,14 @@
-Debian/com.macthemes.axolotl/DEBIAN/control
+Package: com.yasakei.axolotl
+Version: 2511
+Section: Tweaks
+Name: Axolotl for iOS  (Alpha)
+Author: Yasakei, 0xkuj, ifilipis & MacThemes <me@macthemes.me>
+Maintainer: Yasakei <yasakei@proton.me>
+Icon: file:///Library/PreferenceBundles/AxolotlPrefs.bundle/axolotl.png
+Pre-Depends: mobilesubstrate, preferenceloader | com.artikus.preferenceloader
+Depends: firmware (<= 10.3.4)
+Conflicts: com.0xkuj.blockwaupdates, com.ifilipis.fckzck, com.macthemes.axolotl
+Architecture: iphoneos-arm
+Description: Blocks WhatsApp Update Notifications …
+Depiction: http://macthemes.me/package.php?id=com.macthemes.axolotl
+Tag: compatible::ios10, compatible::ios9
